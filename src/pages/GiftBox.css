@@ -1,0 +1,84 @@
+.giftbox-page {
+  padding-top: 40px;
+}
+
+.gift-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 40px 28px;
+  border: 2px solid rgba(212, 175, 55, 0.2);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gift-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.gift-popular {
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 1px var(--color-gold), var(--shadow-sm);
+}
+
+.gift-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--color-gold), #C4956A);
+  color: var(--color-cocoa);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 16px;
+  border-radius: 20px;
+}
+
+.gift-card-title {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.gift-card-price {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-cocoa);
+  margin-bottom: 16px;
+}
+
+.gift-card-desc {
+  color: var(--color-text-light);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.gift-card-contents {
+  list-style: none;
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.gift-card-content-item {
+  padding: 6px 0;
+  font-size: 0.875rem;
+  color: var(--color-text);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.08);
+}
+
+.gift-card-content-item:last-child {
+  border-bottom: none;
+}
+
+.gift-note {
+  text-align: center;
+  padding: 48px 0 0;
+  color: var(--color-text-light);
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
